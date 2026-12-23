@@ -1,0 +1,7 @@
+-> Classification top5:
+  goldfish                       id=  1  p=0.9999
+  tailed_frog                    id= 32  p=0.0000
+  tree_frog                      id= 31  p=0.0000
+  scuba_diver                    id=983  p=0.0000
+  axolotl                        id= 29  p=0.0000
+SUCCESS

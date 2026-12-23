@@ -1,0 +1,10 @@
+
+# build artifacts
+# compile workdir output (copy into model/a2000l/ instead)
+conversion/output/
+evaluator/eval_out/*.npz
+*.pyc
+__pycache__/
+runtime/cpp/build/
+runtime/cpp/output/
+runtime/python/*.jpg

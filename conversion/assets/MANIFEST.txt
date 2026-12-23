@@ -1,0 +1,22 @@
+# HGNetV2 conversion assets - upstream checkpoints (timm safetensors) and exported ONNX
+#
+# The checkpoints and ONNX files below ARE stored in Git so the repo is
+# self-contained: conversion -> compile -> board test can be reproduced from
+# this repository alone. Sizes and SHA256 are listed for verification
+# (checked by ../../tools/verify_assets.py). The ONNX can also be
+# regenerated from the checkpoints with the export script in this folder.
+#
+# file                                           size  sha256
+# ---------------------------------------  ----------  ----------------------------------------------------------------
+pt/hgnetv2_b0.ssld_stage1_in22k_in1k.safetensors   24069368  86511eb4865dcb07aeb81d104cb06106c9b6917f2d7831f71a5f1d174306c325
+pt/hgnetv2_b1.ssld_stage1_in22k_in1k.safetensors   25463072  7c6c2434560c315e58d677a823fbcf8e2ed6a1a883adc036f4da126f281e2706
+pt/hgnetv2_b2.ssld_stage1_in22k_in1k.safetensors   45040952  7693e9bc3728dd0708bb445dfc0e07bfb6bb5fba7442c0be6ab404cded84e64e
+pt/hgnetv2_b3.ssld_stage1_in22k_in1k.safetensors   65364096  11d916b961f6b8f409f894dc5efb633fc045639a4493c4fd1633ca684cc72208
+pt/hgnetv2_b4.ssld_stage1_in22k_in1k.safetensors   79423192  d873024ba7b23bf424ab41874ca449713a28c8010649bc660d35d4ee6e1a5d09
+pt/hgnetv2_b5.ssld_stage1_in22k_in1k.safetensors  158740080  502ca89c12f52d53a2a1e1244e7bef79a0dab57220d890374c40051be6662e0a
+onnx/hgnetv2_b0.ssld_stage1_in22k_in1k.onnx   24006463  790ef808e247f0906bc47123ac8d608abed6d5620210b14fb1b6e66af90d0b4f
+onnx/hgnetv2_b1.ssld_stage1_in22k_in1k.onnx   25389288  bda367e64bffcf53bca8060a761bc0e045fc27add311ddb6cf0a7d702ba4ed3f
+onnx/hgnetv2_b2.ssld_stage1_in22k_in1k.onnx   44893570  06cb939dbc34f26ee98eb9d578b11db3177956f2281ff18120cbecbb2d50d8e0
+onnx/hgnetv2_b3.ssld_stage1_in22k_in1k.onnx   65170142  9737e92bfe6912a4bb55feacb73de9586e395fcdfbc6e3a182d03ef3bbba9d6d
+onnx/hgnetv2_b4.ssld_stage1_in22k_in1k.onnx   79144775  db59dbe2ff3a6e9310c74fb52add905b2cba8408c5206f80c93efa4a38320070
+onnx/hgnetv2_b5.ssld_stage1_in22k_in1k.onnx  158167842  5932c20cea6cf6e693d41035489f689a1ab1274d1331c7196d5d55f7ae1cf512

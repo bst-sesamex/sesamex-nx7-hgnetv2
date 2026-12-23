@@ -1,0 +1,149 @@
+schema: 1
+name: sesamex-nx7-hgnetv2
+chip: NX-7100-D032-L
+bstnnx: bst_ai_tools 2.2.0-a2000l (BSTNNX FP16)
+bsnnrt: 0.13 (board libbsnnrt v1.5.7)
+precision: f16
+input:
+  size:
+  - 224
+  - 224
+  format: RGB
+  mean: 0.485/0.456/0.406
+  scale: 1/255 then (x-mean)/std
+task:
+  description: "HGNetV2 Paddle B0-B6 diagnostic migration: efficient stem-downsampling + dense stage layout, 224x224 RGB input, 1000-class logits."
+  chips:
+    a2000l:
+    - variant: hgnetv2_b0.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 6.0
+      files:
+        metadata.bin:
+          size: 237
+          sha256: e4ce9ebb2f71c29dfaf4aabcee4a094049cccf4c8d7cef6855f27b96cf8e4d1b
+        weight_0.bin:
+          size: 11867680
+          sha256: b11cd545e8e323e6f0982e0c1a5aaec8287cac30d080914df5371ac5add8251f
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 86432
+          sha256: 58424e036fa462e41c9ede49b4329fecb4cfc9c74c17190255634fcdf420961d
+        rvv_lib.bin:
+          size: 163840
+          sha256: e02d3ae7a6348228c3dfcdee422fb4ba3ac421a2f88ed74fe19c2891110cbb49
+    - variant: hgnetv2_b1.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 6.34
+      files:
+        metadata.bin:
+          size: 237
+          sha256: 719f31a412ebaf0a9cb650c68366999900280f2fb2e5d63b2703bed4801ba35d
+        weight_0.bin:
+          size: 12583328
+          sha256: f99fd191fef7f27937c13cd76e04c1a484e9d74bc66f89b93b725654a2af46e9
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 86432
+          sha256: 671b21ca4d07f7756b41b6947cecec6b2f40feaa7e47c4fb7d93c50380693e5a
+        rvv_lib.bin:
+          size: 163840
+          sha256: e02d3ae7a6348228c3dfcdee422fb4ba3ac421a2f88ed74fe19c2891110cbb49
+    - variant: hgnetv2_b2.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 11.22
+      files:
+        metadata.bin:
+          size: 237
+          sha256: 7b34e90b3014aec5ce24b874d8576d43a20ef18c3c2abe5da96f1a027dbe109a
+        weight_0.bin:
+          size: 22294016
+          sha256: 79cfeef17d317d11b02f6b46608d0772f3046cc77be3e47bfc7340aeed1ba6a7
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 127456
+          sha256: cc61953a10120addafdddb7cad46a352e4391a30acd1cf69f986b3153358e1cc
+        rvv_lib.bin:
+          size: 163840
+          sha256: e02d3ae7a6348228c3dfcdee422fb4ba3ac421a2f88ed74fe19c2891110cbb49
+    - variant: hgnetv2_b3.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 16.29
+      files:
+        metadata.bin:
+          size: 237
+          sha256: 3c0f2dc75144873de1fbcd51c840856f8c01efe5487c20e0d96fb518607842a6
+        weight_0.bin:
+          size: 31937952
+          sha256: 4fc26fb0f9b51e54c6cded1bfa486798e00d1132d83f19d50ce988c7ebd3073b
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 150264
+          sha256: cbc20cfabf1310f7f139d7e6cf8ffa0c4a4817998a77e25834d095fd5c2a785d
+        rvv_lib.bin:
+          size: 163840
+          sha256: e02d3ae7a6348228c3dfcdee422fb4ba3ac421a2f88ed74fe19c2891110cbb49
+    - variant: hgnetv2_b4.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 19.8
+      files:
+        metadata.bin:
+          size: 237
+          sha256: ce95089627a1bc7fd3d19ab41602c826c72a70119a256986126dff8e30088524
+        weight_0.bin:
+          size: 39116192
+          sha256: 29b9ab0b51b2cb66ef820a7d61738bbab0778d1069af80eb697ebd3a1f6858d8
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 147004
+          sha256: 57a5396a9f1edae0f4e00218dfb000cb2eeadf7ab22e46d614ac68cbc9405b34
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+    - variant: hgnetv2_b5.ssld_stage1_in22k_in1k
+      status: HISTORICAL
+      source: timm package retained for master-layout compatibility
+      params_m: 39.57
+      files:
+        metadata.bin:
+          size: 237
+          sha256: bc2cdfe784714153838f8573ad55907ddb1d59bd4a6a5704965928ab0eae4373
+        weight_0.bin:
+          size: 77081600
+          sha256: dd066beb70860674e9fc0b0205ea27f2218168811e82f8ac7af6402a9508b4a8
+        weight_1.bin:
+          size: 0
+          sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        low_level_dag_0.bin:
+          size: 279380
+          sha256: 0e23ad4e914b00cceb7ff78de7ff09fb86522a0fccd304600daacf2634f5ae87
+        rvv_lib.bin:
+          size: 163840
+          sha256: db02e867125b66570177662a31db32a8e16bfbb000dd40602c531a21c1e15e3e
+
+# Current Paddle diagnostic evidence; not a formal release asset until provenance and permission are verified.
+paddle_diagnostic:
+  status: NOT_RELEASED
+  report: benchmarks/a2000l/paddle_diagnostic.md
+  fixed_panel: evaluator/fixed_panel.json
+  board: NX-7100-D032-L
+  compiler: bst_ai_tools:2.2.0-a2000l
+  candidates_tested: 17
+  board_runtime_pass: 17
+  numerical_pass: 17
+  gate: relative_l2_p95_percent <= 1.0 and max_percent <= 3.0
