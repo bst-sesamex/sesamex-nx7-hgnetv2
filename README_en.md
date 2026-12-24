@@ -28,7 +28,7 @@ HGNetV2 image classification on BST **NX-7100-D032-L** — Paddle B0–B6 migrat
 
 | Model | Params | FPS |
 |---|---:|---:|
-| `PP-HGNetV2-B0` | 6.00M | 2866.05 |
+| `PP-HGNetV2-B0` | 6.00M | 3057.08 |
 | `PP-HGNetV2-B1` | 6.34M | 2992.29 |
 | `PP-HGNetV2-B2` | 11.22M | 2159.61 |
 | `PP-HGNetV2-B3` | 16.29M | 1765.81 |

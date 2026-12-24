@@ -8,7 +8,7 @@ English | [简体中文](./README.md)
 
 | Model | FPS |
 |---|---:|
-| `PP-HGNetV2-B0` | **2866.05** |
+| `PP-HGNetV2-B0` | **3057.08** |
 | `PP-HGNetV2-B1` | **2992.29** |
 | `PP-HGNetV2-B2` | **2159.61** |
 | `PP-HGNetV2-B3` | **1765.81** |
